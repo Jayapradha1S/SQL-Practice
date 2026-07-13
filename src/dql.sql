@@ -26,3 +26,20 @@ select emp_name,age from staff where monthly_salary>40000 and dept_id=1 order by
 select top 5 emp_name,age from staff order by age asc;
 
 select avg(monthly_salary) as avgsal from staff group by dept_id;
+
+
+---structure+data
+select * into emp2 from staff;
+select * from emp2;
+---structure 
+select * into emp3 from emp2 where 1=0;
+select * from emp3;
+
+insert into emp3 select * from staff;
+
+INSERT INTO Staff
+(emp_id, emp_name, age, monthly_salary, dept_id)
+VALUES
+
+(120, 'Rahul', 27, 52000.00, 30)
+select * from staff;
