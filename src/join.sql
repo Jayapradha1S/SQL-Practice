@@ -32,7 +32,7 @@ select count(emp_id) as em_count,d.dept_id,d.dept_name
 from staff s 
 left join Department d
 on s.dept_id=d.dept_id 
-group by d.dept_id,d.dept_name;
+group by d.dept_id,d.dept_name ;
 
 
 ---minimum salary for each department
@@ -94,4 +94,9 @@ inner join Project p
 on d.dept_id=p.dept_id
 where dept_name='cse'; 
 ---use left join to preserve all----
+
+---cross join(every possible ways)
+select pro_name,dept_name
+from Project 
+cross join Department;
 
